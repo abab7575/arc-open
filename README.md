@@ -33,6 +33,12 @@ In CI (fails the job if your UCP profile or WebMCP breaks):
     require: ucp,webmcp
 ```
 
+Agent skill: give your agent ARC's check before checkout (folder [`skills/arc-checkout-check`](skills/arc-checkout-check/SKILL.md)):
+
+```bash
+npx skills add abab7575/arc-open
+```
+
 Benchmark your shopping agent: run it on the 100 stores in [`benchmark/arc-100/v1/arc-100.csv`](benchmark/arc-100/v1/arc-100.csv), stop before payment, and submit using the [spec](docs/leaderboard-spec.md).
 
 ## The data
